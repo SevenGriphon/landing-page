@@ -78,3 +78,42 @@ a {
     color: #f9faf8;
     font-weight: bold;
 }
+
+.info {
+    padding: 80px 200px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #f9faf8;
+    gap: 24px;
+}
+
+.info-header {
+    color: #1F2937;
+    font-size: 32px;
+    font-weight: 900;
+}
+
+.cards-container {
+    width: 100%;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.info-card {
+    width: 150px;
+}
+
+.info-image {
+    width: 150px;
+    height: 150px;
+    border: 5px solid #3882f6;
+    border-radius: 16px;
+    margin-bottom: 8px;
+}
+
+.info-card p {
+    margin: 0;
+    color: rgb(109, 116, 125);
+    text-align: center;
+}
