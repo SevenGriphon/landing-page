@@ -129,8 +129,9 @@ a {
 
 .quote-text {
     color: #1F2937;
-    font-size: 32px;
+    font-size: 36px;
     font-weight: 300;
+    padding: 0 32px;
 }
 
 .author {
