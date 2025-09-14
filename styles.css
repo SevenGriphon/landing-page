@@ -140,3 +140,41 @@ a {
     font-weight: bold;
     align-self: flex-end;
 }
+
+.sign-up {
+    padding: 80px 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #f9faf8;
+    color: #e5e7eb;
+}
+
+.sign-up p {
+    margin: 0;
+}
+
+.container {
+    background-color: #3882f6;
+    width: 100%;
+    border-radius: 8px;
+    padding: 36px 86px;
+    justify-content: space-evenly;
+    display: flex;
+}
+
+.sign-up-header {
+    color: #f9faf8;
+    font-weight: 900;
+    margin-bottom: 8px;
+}
+
+.sign-up button {
+    background-color: #3882f6;
+    border-radius: 8px;
+    padding: 0px 32px;
+    border: 3px solid #f9faf8;
+    font-size: 16px;
+    color: #f9faf8;
+    font-weight: bold;
+}
