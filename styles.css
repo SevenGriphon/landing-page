@@ -117,3 +117,26 @@ a {
     color: rgb(109, 116, 125);
     text-align: center;
 }
+
+.quote {
+    padding: 80px 200px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #e5e7eb;
+}
+
+.quote-text {
+    color: #1F2937;
+    font-size: 32px;
+    font-weight: 300;
+}
+
+.author {
+    color: #1F2937;
+    font-size: 24px;
+    margin-right: 24px;
+    font-weight: bold;
+    align-self: flex-end;
+}
