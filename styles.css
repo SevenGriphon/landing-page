@@ -178,3 +178,12 @@ a {
     color: #f9faf8;
     font-weight: bold;
 }
+
+.footer {
+    padding: 32px 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #1F2937;
+    color: #e5e7eb;
+}
